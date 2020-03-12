@@ -1,1 +1,1 @@
-![prog 2](https://github.com/Leopoldarroyo25/ProgBasica/blob/master/2.png)
+![prog22](https://github.com/Leopoldarroyo25/ProgBasica/blob/master/22.png)![prog 2](https://github.com/Leopoldarroyo25/ProgBasica/blob/master/2.png)
